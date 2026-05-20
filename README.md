@@ -21,7 +21,7 @@ Quick run
 From the workspace root run:
 
 ```bash
-python C:/Users/leesam197/chrono_courier/src/timeline_demo.py --seed 12345 --length 60
+python C:/Users/%userprofile%/chrono_courier/src/timeline_demo.py --seed 12345 --length 60
 ```
 
 This will generate a route and apply a few example temporal actions (plant seed, repair bridge, destroy factory), then print a compact world summary and serialized events.
